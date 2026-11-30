@@ -19,6 +19,10 @@ TypeScript · JavaScript · Vue/Nuxt · React/NextJS · HTML/CSS · Node.js · n
 - [autodetal36](https://github.com/nikita-zakharov/autodetal36) — сайт-визитка по подбору автозапчастей в Воронеже на Astro.
 - [metall-list](https://github.com/nikita-zakharov/metall-list) — сайт компании «Металл-лист» на Astro с формой заявки.
 
+## Онлайн-курсы
+
+Разработал два онлайн-курса на [Stepik](https://stepik.org/users/927703888/): «HTML для всех: Освойте фундамент любого веб-сайта» и «CSS Flexbox — Создание адаптивных веб-сайтов».
+
 ## Портфолио
 
 [nzakharov.pro](https://nzakharov.pro)
