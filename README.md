@@ -11,7 +11,7 @@
 
 ## Технологии и инструменты
 
-TypeScript · JavaScript · Vue · React · Astro · Node.js · n8n · LLM API · Git · Docker
+TypeScript · JavaScript · Vue/Nuxt · React/NextJS · HTML/CSS · Node.js · n8n · LLM API · Git · Docker
 
 ## Проекты
 
