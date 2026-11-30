@@ -1,18 +1,22 @@
-## Hi there 👋
-Welcome to my GitHub Page. My name is Nikita, I am frontend developer.
-### My favorite tools and technologies
-HTML & CSS, Javascript, Typescript, Vue, Nuxt, React, Tailwind and more.
-<!--
-**nikita-zakharov/nikita-zakharov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Привет! 👋
 
-Here are some ideas to get you started:
+Я Никита, веб-разработчик с 10-летним опытом. Разрабатываю сайты, веб-приложения, ИИ-помощников и решения для автоматизации бизнеса.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Направления работы
+
+- Веб-разработка
+- Автоматизация бизнес-процессов
+- ИИ-помощники и чат-боты
+- Интеграция сервисов через API
+
+## Технологии и инструменты
+
+TypeScript · JavaScript · Vue · React · Astro · Node.js · n8n · LLM API · Git · Docker
+
+## Проекты
+
+- [AI Lead Analyzer](https://github.com/nikita-zakharov/ai-lead-analyzer) — автоматизация анализа и обработки входящих заявок с помощью ИИ.
+
+## Портфолио
+
+[nzakharov.pro](https://nzakharov.pro)
