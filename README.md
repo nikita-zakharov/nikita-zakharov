@@ -16,6 +16,8 @@ TypeScript · JavaScript · Vue · React · Astro · Node.js · n8n · LLM API �
 ## Проекты
 
 - [AI Lead Analyzer](https://github.com/nikita-zakharov/ai-lead-analyzer) — автоматизация анализа и обработки входящих заявок с помощью ИИ.
+- [autodetal36](https://github.com/nikita-zakharov/autodetal36) — сайт-визитка по подбору автозапчастей в Воронеже на Astro.
+- [metall-list](https://github.com/nikita-zakharov/metall-list) — сайт компании «Металл-лист» на Astro с формой заявки.
 
 ## Портфолио
 
