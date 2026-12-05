@@ -8,6 +8,8 @@
 
 TypeScript · JavaScript · REST API · n8n · LLM API · Git · Docker · Linux · VPS
 
+AI-инструменты разработки: Codex · Claude Code. Основной инструмент — Codex.
+
 Опыт разработки интерфейсов: Vue/Nuxt · React · HTML/CSS. Node.js/Express.
 
 ## AI и интеграции
