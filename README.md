@@ -1,35 +1,25 @@
-# Привет! 👋
+# AI-разработка и автоматизация бизнеса
 
+Разрабатываю AI-инструменты, чат-ботов и автоматизации. Ежедневно работаю с Codex, проверяю и дорабатываю сгенерированный код.
 
-Я Никита, веб-разработчик. Разрабатываю сайты, веб-приложения, ИИ-помощников и решения для автоматизации бизнеса.
-
-
-## Направления работы
-
-
-- Веб-разработка
-- Автоматизация бизнес-процессов
-- ИИ-помощники и чат-боты
-- Интеграция сервисов через API
-
+Могу разрабатывать CRM, дашборды, административные панели и другие внутренние инструменты для бизнеса, связывать их с внешними сервисами через API.
 
 ## Технологии и инструменты
 
+TypeScript · JavaScript · REST API · n8n · LLM API · Git · Docker · Linux · VPS
 
-TypeScript · JavaScript · Vue/Nuxt · React/NextJS · HTML/CSS · Node.js · n8n · LLM API · Git · Docker
+Опыт разработки интерфейсов: Vue/Nuxt · React · HTML/CSS. Node.js/Express — базовый уровень.
 
+## AI и интеграции
 
-## Проекты
+- [AI Lead Analyzer](https://github.com/nikita-zakharov/ai-lead-analyzer) — демонстрационный сервис анализа заявок с LLM и интеграциями. Vue 3, n8n, GigaChat, Google Sheets, Telegram.
+- [Бот для сбора обращений](https://github.com/nikita-zakharov/autodetal36-max-bot) — проект бота для мессенджера MAX. JavaScript, MAX Bot API.
 
+## Дополнительные веб-проекты
 
-- [AI Lead Analyzer](https://github.com/nikita-zakharov/ai-lead-analyzer) — автоматизация анализа и обработки входящих заявок с помощью ИИ.
-- [autodetal36](https://github.com/nikita-zakharov/autodetal36) — сайт-визитка по подбору автозапчастей в Воронеже на Astro.
-- [metall-list](https://github.com/nikita-zakharov/metall-list) — сайт компании «Металл-лист» на Astro с формой заявки.
-
+- [autodetal36](https://github.com/nikita-zakharov/autodetal36) — сайт для бизнеса на Astro.
+- [metall-list](https://github.com/nikita-zakharov/metall-list) — сайт компании на Astro с формой заявки.
 
 ## Обучение начинающих
 
-
-Помогаю начинающим освоить веб-разработку. Разработал практические обучающие материалы по HTML и CSS Flexbox, опубликованные на [Stepik](https://stepik.org/users/927703888/).
-
-
+Автор практических обучающих материалов по HTML и CSS Flexbox на [Stepik](https://stepik.org/users/927703888/).
