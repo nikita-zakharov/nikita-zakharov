@@ -1,27 +1,19 @@
-# AI-разработка и автоматизация бизнеса
+# Никита Захаров
 
-Разрабатываю AI-инструменты, чат-ботов и автоматизации. Ежедневно работаю с Codex, проверяю и дорабатываю сгенерированный код.
+Разрабатываю веб-приложения, чат-ботов и интеграции. Работаю с TypeScript и JavaScript. Сейчас занимаюсь LLM-инструментами и автоматизацией бизнес-процессов.
 
-Могу разрабатывать CRM, дашборды, административные панели и другие внутренние инструменты для бизнеса, связывать их с внешними сервисами через API.
+## Проекты
 
-## Технологии и инструменты
+- [AI Lead Analyzer](https://github.com/nikita-zakharov/ai-lead-analyzer) — веб-чат для анализа обращений с интеграциями n8n, GigaChat, Google Sheets и Telegram.
+- [MAX-бот](https://github.com/nikita-zakharov/autodetal36-max-bot) — сбор заявок, хранение черновиков в SQLite и уведомления менеджеру.
+- Веб-проекты на Astro: [АвтоДеталь36](https://github.com/nikita-zakharov/autodetal36) и [Металл-лист](https://github.com/nikita-zakharov/metall-list).
 
-TypeScript · JavaScript · REST API · n8n · LLM API · Git · Docker · Linux · VPS
+## Стек
 
-AI-инструменты разработки: Codex · Claude Code. Основной инструмент — Codex.
+TypeScript · JavaScript · Vue · React · Node.js · n8n · Docker · Linux
 
-Опыт разработки интерфейсов: Vue/Nuxt · React · HTML/CSS. Node.js/Express.
+Инструменты разработки: Codex · Claude Code.
 
-## AI и интеграции
+## Обучающие материалы
 
-- [AI Lead Analyzer](https://github.com/nikita-zakharov/ai-lead-analyzer) — демонстрационный сервис анализа заявок с LLM и интеграциями. Vue 3, n8n, GigaChat, Google Sheets, Telegram.
-- [Бот для сбора обращений](https://github.com/nikita-zakharov/autodetal36-max-bot) — проект бота для мессенджера MAX. JavaScript, MAX Bot API.
-
-## Дополнительные веб-проекты
-
-- [autodetal36](https://github.com/nikita-zakharov/autodetal36) — сайт для бизнеса на Astro.
-- [metall-list](https://github.com/nikita-zakharov/metall-list) — сайт компании на Astro с формой заявки.
-
-## Обучение начинающих
-
-Автор практических обучающих материалов по HTML и CSS Flexbox на [Stepik](https://stepik.org/users/927703888/).
+Автор курсов по HTML и CSS Flexbox на [Stepik](https://stepik.org/users/927703888/).
